@@ -1,1 +1,1 @@
-Place the terrain tracks here using the exact filenames listed in the repository README.
+Place 1.mp3, 2.mp3, 3.mp3, 4.mp3, and 5.mp3 here. The game shuffles battle tracks.
